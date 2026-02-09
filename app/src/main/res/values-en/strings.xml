@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">BusinessCard</string>
+    <string name="full_name">Jafarova Sabina</string>
+    <string name="group">student of group B23-191-1</string>
+    <string name="phone">+7 (912) 872-21-79</string>
+    <string name="telegram">\@sabina</string>
+    <string name="email">sabinasolveig@gmail.com</string>
+</resources>

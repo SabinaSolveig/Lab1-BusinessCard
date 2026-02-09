@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Визитная карточка</string>
+    <string name="full_name">Джафарова Сабина</string>
+    <string name="group">студент группы Б23-191-1</string>
+    <string name="phone">+7 (912) 872-21-79</string>
+    <string name="telegram">\@sabina</string>
+    <string name="email">sabinasolveig@gmail.com</string>
+</resources>
